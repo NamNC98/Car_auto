@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DriveNova Auto</string>
+    <string name="mode_lite">Chế độ Lite (Dùng ngay)</string>
+    <string name="mode_pro">Chế độ Pro (Mở rộng)</string>
+</resources>
